@@ -1,0 +1,11 @@
+.DS_Store
+
+# Python
+backend/.venv/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+
+# Frontend build output
+frontend/dist/
+frontend/dist-ssr/

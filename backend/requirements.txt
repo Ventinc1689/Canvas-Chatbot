@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+pydantic-ai-slim[bedrock,mcp,logfire]
+logfire[fastapi]
+python-dotenv
+canvas-mcp
