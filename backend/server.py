@@ -59,7 +59,30 @@ class Deps:
 
 # Scales down the tools being called
 STUDENT_TOOLS = {
-    "get_my_todo_items", "get_my_submission_status", "get_my_course_grades", "list_courses", "get_course_details", "list_pages", "get_page_content", "list_modules", "list_module_items", 
+    # Personal
+    "get_my_peer_reviews_todo",
+    "get_my_course_grades",
+    "get_my_submission_status",
+    "get_my_todo_items",
+    "get_my_upcoming_assignments",
+ 
+    # Course management
+    "list_courses",
+    "get_course_details",
+    "get_course_structure",
+ 
+    # Content
+    "list_pages",
+    "get_page_content",
+    "get_page_details",
+    "list_modules",
+    "list_announcements",
+ 
+    # Discussions
+    "list_discussion_topics",
+    "get_discussion_topic_details",
+    "list_discussion_entries",
+    "get_discussion_entry_details",
 }
 
 
